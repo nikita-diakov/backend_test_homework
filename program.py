@@ -1,1 +1,2 @@
-print('Я домашка')
+print('Im homework')
+print('Practicing git')
